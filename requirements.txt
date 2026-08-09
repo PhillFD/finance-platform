@@ -1,0 +1,8 @@
+dlt[filesystem]
+dlt[parquet]
+dlt[ducklake]
+dbt-core
+dbt-duckdb
+duckdb
+numpy
+pandas
